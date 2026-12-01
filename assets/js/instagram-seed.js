@@ -92,8 +92,8 @@
         "code":  "DXcaveUitq3",
         "date":  "2026-04-22T18:35:59Z",
         "title":  "1, 2, 3 ili 4?",
-        "excerpt":  "1, 2, 3 ili 4? • Pisite mi utiske, ja ne mogu da se odlucim 🥰🌷 • #bojeproleca #novakolekcija🎀🛍🆕️ #lady #dress #fashion",
-        "caption":  "1, 2, 3 ili 4? \nPisite mi utiske, ja ne mogu da se odlucim 🥰🌷\n\n#bojeproleca #novakolekcija🎀🛍🆕️ #lady #dress #fashion",
+        "excerpt":  "1, 2, 3 ili 4? • Pisite mi utiske, ja ne mogu da se odlucim 🥰🌷 • #bojeproleca #novakolekcija🎀🛍🆕️ #lady #dress",
+        "caption":  "1, 2, 3 ili 4? \nPisite mi utiske, ja ne mogu da se odlucim 🥰🌷\n\n#bojeproleca #novakolekcija🎀🛍🆕️ #lady #dress",
         "image":  "images/instagram/post-09.jpg",
         "url":  "https://www.instagram.com/p/DXcaveUitq3/",
         "source":  "instagram-public-qw__fashion"

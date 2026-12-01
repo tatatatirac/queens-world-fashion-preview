@@ -1,7 +1,7 @@
 window.QW_DEFAULTS = {
   version: "2026-05-20-qw-refresh-v3",
   settings: {
-    storeName: "Queen's World Fashion",
+    storeName: "Queen's World",
     instagramHandle: "@qw__fashion",
     instagramUrl: "https://www.instagram.com/qw__fashion/",
     location: "Zemun",
@@ -12,7 +12,7 @@ window.QW_DEFAULTS = {
     contactPhone: "",
     contactEmail: "",
     footerNote: "Pažljivo birani modeli za svakodnevnu eleganciju.",
-    landingEyebrow: "Queen's World Fashion",
+    landingEyebrow: "Queen's World",
     landingTitle: "Iz naših ruku. Po vašoj meri.",
     landingLead:
       "Kod nas u Zemunu svaki model izrađujemo ručno, od prvog kroja do poslednjeg šava. Biramo materijale, krojimo i šijemo sa pažnjom, da biste se u našim modelima osećale lepo i udobno. Želite drugačiju dužinu ili malu korekciju kroja? Javite nam svoje mere i želje, pa ćemo se dogovoriti kako da model prilagodimo vama.",

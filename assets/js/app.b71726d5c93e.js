@@ -700,7 +700,7 @@
     target.innerHTML = `
       <section class="mb-10">
         <p class="mini-label mb-3">Instagram</p>
-        <h1 class="section-title font-serif">Objave sa profila ${QW.escapeHtml(settings.instagramHandle)}</h1>
+        <h1 class="section-title font-serif">Objave sa profila <a class="instagram-title-link" href="${QW.escapeHtml(settings.instagramUrl)}" target="_blank" rel="noreferrer">${window.QW_LANDING?.instagramIcon || ""}<span>${QW.escapeHtml(settings.instagramHandle)}</span></a></h1>
         <p class="section-subtitle mt-4 max-w-3xl">Početno stanje je popunjeno javno dostupnim objavama sa profila, a iz admin taba Instagram Sync možeš kasnije da ubaciš svoj token i osvežiš sadržaj.</p>
       </section>
       <section class="grid gap-6 md:grid-cols-2 xl:grid-cols-3">

@@ -251,6 +251,12 @@
     if (settings.footerNote === "Pažljivo birani modeli za svakodnevnu eleganciju.") {
       settings.footerNote = "Pažljivo birani ručno rađeni modeli za svakodnevnu eleganciju.";
     }
+    if (settings.storeName === "Queen's World Fashion") {
+      settings.storeName = "Queen's World";
+    }
+    if (settings.landingEyebrow === "Queen's World Fashion") {
+      settings.landingEyebrow = "Queen's World";
+    }
     return settings;
   }
 
