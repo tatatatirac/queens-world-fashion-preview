@@ -84,7 +84,7 @@
         <button type="button" class="footer-exit-logo" data-exit-gate-open aria-label="Otvori izlaz sa sajta">
           <img src="images/brand-crown-transparent.png" alt="" width="40" height="33" loading="lazy" aria-hidden="true">
         </button>
-        <p class="atelier-footer-copyright">© 2026 Kaleya Ventures LLC</p>
+        <p class="atelier-footer-copyright">© 2026 Kaleya Ventures</p>
       </footer>
       <div class="footer-exit-gate" data-exit-gate hidden>
         <section class="footer-exit-dialog" role="dialog" aria-modal="true" aria-labelledby="footerExitQuestion">
